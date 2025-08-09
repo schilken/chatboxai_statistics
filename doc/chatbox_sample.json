@@ -1,0 +1,161 @@
+{
+	"session:b2c2e2f3-595d-487e-b8dd-9411ca871bd9": {
+		"name": "Sachbuch Assistent",
+		"type": "chat",
+		"picUrl": "",
+		"messages": [
+			{
+				"id": "7be20185-4387-420e-8957-2be6ebfd4d68",
+				"role": "system",
+				"contentParts": [
+					{
+						"type": "text",
+						"text": "Rolle und Ziel:"
+					}
+				]
+			},
+			{
+				"id": "6412ac1b-20c2-4b5c-b16b-4a49ce77debe",
+				"role": "user",
+				"contentParts": [
+					{
+						"type": "text",
+						"text": "/start"
+					}
+				],
+				"timestamp": 1754568515533,
+				"wordCount": 1,
+				"tokenCount": 8
+			},
+			{
+				"id": "68706f91-fe2a-4731-aa8f-b77e099818d7",
+				"role": "assistant",
+				"contentParts": [
+					{
+						"type": "reasoning",
+						"text": "We need to follow the developer instructions. The user typed \"/start\". "
+					},
+					{
+						"type": "text",
+						"text": "Super, dann legen wir los! "
+					}
+				],
+				"timestamp": 1754568516385,
+				"generating": false,
+				"wordCount": 67,
+				"tokenCount": 108,
+				"aiProvider": "groq",
+				"model": "Groq API (openai/gpt-oss-120b)",
+				"status": [],
+				"firstTokenLatency": 412,
+				"tokensUsed": 847
+			},
+			{
+				"id": "edca4321-d28b-46c5-b595-a44363c280b4",
+				"role": "user",
+				"contentParts": [
+					{
+						"type": "text",
+						"text": "Instagram für Indie Verlage"
+					}
+				],
+				"timestamp": 1754568589910,
+				"wordCount": 4,
+				"tokenCount": 12
+			},
+			{
+				"id": "da42617d-bc78-4a4a-a9e0-92ce6dcd4685",
+				"contentParts": [
+					{
+						"type": "reasoning",
+						"text": "We need to follow the instructions. The user gave"
+					},
+					{
+						"type": "text",
+						"text": "**Gliederung – "
+					}
+				],
+				"role": "assistant",
+				"timestamp": 1754568593295,
+				"generating": false,
+				"wordCount": 326,
+				"tokenCount": 817,
+				"aiProvider": "groq",
+				"model": "Groq API (openai/gpt-oss-120b)",
+				"status": [],
+				"firstTokenLatency": 558,
+				"tokensUsed": 1670
+			}
+		],
+		"copilotId": "95ba47fc-a263-48ca-bb29-54aca9c55657:9c40a01f-a94d-4ec6-a32d-9895e2627125",
+		"settings": {
+			"provider": "groq",
+			"modelId": "openai/gpt-oss-120b",
+			"maxContextMessageCount": 6
+		},
+		"id": "b2c2e2f3-595d-487e-b8dd-9411ca871bd9",
+		"messageForksHash": {},
+		"threadName": "Start"
+	},
+	"session:8c02da70-a0b5-4505-babb-0b4d28945163": {
+		"name": "PromptAI",
+		"type": "chat",
+		"messages": [
+			{
+				"id": "d0bcfa20-6ad4-400f-9151-1b74c14a83f3",
+				"role": "system",
+				"contentParts": [
+					{
+						"type": "text",
+						"text": "You are a helpful assistant."
+					}
+				],
+				"timestamp": 1754570316506
+			},
+			{
+				"id": "27f97d1b-3ee7-422d-a125-138eed5312da",
+				"role": "user",
+				"contentParts": [
+					{
+						"type": "text",
+						"text": "Erstelle einen Prompt für"
+					}
+				],
+				"timestamp": 1754570638060,
+				"wordCount": 30,
+				"tokenCount": 76
+			},
+			{
+				"id": "dc2e6063-4c0c-49ae-bfde-b42b6d54df46",
+				"contentParts": [
+					{
+						"type": "reasoning",
+						"text": "The user asks "
+					},
+					{
+						"type": "text",
+						"text": "**Prompt for "
+					}
+				],
+				"role": "assistant",
+				"timestamp": 1754570641837,
+				"generating": false,
+				"wordCount": 683,
+				"tokenCount": 1759,
+				"aiProvider": "groq",
+				"model": "Groq API (openai/gpt-oss-120b)",
+				"status": [],
+				"firstTokenLatency": 536,
+				"tokensUsed": 1842
+			}
+		],
+		"settings": {
+			"provider": "groq",
+			"modelId": "openai/gpt-oss-120b",
+			"maxContextMessageCount": 6
+		},
+		"id": "8c02da70-a0b5-4505-babb-0b4d28945163",
+		"messageForksHash": {},
+		"threadName": "PromptAI"
+	}
+}
